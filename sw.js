@@ -1,4 +1,4 @@
-const KEY="0fc09d0375b79e9b3439e793a3e8855a6f2560bb688aa723a1b8f0610604c165",VERSION="5.4";
+const KEY="790e49a53a39c4c22552201f71a59af01a6a88dbf01b2ee4121803e90634f79b",VERSION="5.5";
 // The complete UI, demo, editor and decoder share a single public HTML
 // response. Install this independently of model downloads and never cache
 // user-selected files. The previous verified component cache remains usable.
